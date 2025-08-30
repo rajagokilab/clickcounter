@@ -1,12 +1,12 @@
 // App.jsx
 import React from "react";
-import Greeting from "./components/Greetings";
+import ProfileCard from "./components/ProfileCard";
 
 const App = () => {
   return (
     <div>
-      <Greeting name="Alice" />
-      <Greeting name="Bob" />
+      <ProfileCard name="John Doe" age={28} location="New York" />
+      <ProfileCard name="Alice Smith" age={25} location="London" />
     </div>
   );
 };
