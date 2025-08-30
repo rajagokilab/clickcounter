@@ -1,11 +1,11 @@
 // App.jsx
 import React from "react";
-import WelcomeMessage from "./components/WelcomeMessage";
+import ClickCounter from "./components/ClickCounter";
 
 const App = () => {
   return (
     <div>
-      <WelcomeMessage />
+      <ClickCounter />
     </div>
   );
 };
