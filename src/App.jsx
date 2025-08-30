@@ -1,15 +1,12 @@
 // App.jsx
 import React from "react";
-import PersonalBio from "./components/PersonalBio";
+import Greeting from "./components/Greetings";
 
 const App = () => {
   return (
     <div>
-      <PersonalBio
-        name="John Doe"
-        age={25}
-        bio="I am a web developer passionate about building interactive user interfaces and learning new technologies."
-      />
+      <Greeting name="Alice" />
+      <Greeting name="Bob" />
     </div>
   );
 };
